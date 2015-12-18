@@ -23,7 +23,9 @@ Note that rain is started and stopped by using =/toggledownfall=.
 The configuration file for Better Rain can be found in =./minecraft/config/betterrain=.
 
 #+BEGIN_EXAMPLE
-# general options apply to how the server side thread handles the various dimensions.  In SMP these do not apply to the client as the server will send information to the client as to how to handle.
+# general options apply to how the server side thread handles the various dimensions.
+# In SMP these do not apply to the client as the server will send information to the
+# client as to how to handle.
 general {
     # Treat dimension ID list as a black list [default: true]
     B:"Black List"=true
