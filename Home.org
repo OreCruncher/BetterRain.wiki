@@ -50,7 +50,7 @@ rain {
     B:"Always Override Sound"=true
 
     # Factor to apply to rain sound level to adjust [range: 0.0 ~ 1.0, default: 1.0]
-    S
+    S:"Sound Level"=1.0
 }
 #+END_EXAMPLE
 
