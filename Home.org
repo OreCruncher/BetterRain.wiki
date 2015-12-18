@@ -11,7 +11,43 @@ For those that aren't familiar, this mod will change how rain and snow is experi
 Rain and snowfall are modified for worlds that are considered "surface worlds".  For regular Minecraft this means that it will only apply to Overworld since neither the Nether or The End experience rainfall.  For modded dimensions if the World returns =true= to =isSurfaceWorld()= Better Rain will apply rain/snow fall mechanics as needed.
 
 **** Commands
-There is a single command, =/rain=.  This can be used by an OP to change the intensity of rain fall.  Rain is still started/stopped using =/toggledownfall=.
+Better Rain has a single command, =/rain=.  It is usable by an OP and can do several things:
+
++ =/rain <0-100>= Sets the rain strength to the specified value.  The effects are only visible if it is currently raining.  Applies to the dimension where the OP is standing.
+
++ =/rain status= Prints out debug information related to the current status of rain in the current dimension.
+
+Note that rain is started and stopped by using =/toggledownfall=.
 
 **** Configuration
-The configuration file for Better Rain can be found in =./minecraft/config/betterrain=.  The only client side tunable parameter is =Sound Level=.  This scales the volume of rain sound based on player preference.  Lower values means lower volume.  0 will turn it off.
+The configuration file for Better Rain can be found in =./minecraft/config/betterrain=.
+
+##+BEGIN_EXAMPLE
+# general options apply to how the server side thread handles the various dimensions.  In SMP these do not apply to the client as the server will send information to the client as to how to handle.
+general {
+    # Treat dimension ID list as a black list [default: true]
+    B:"Black List"=true
+
+    # Comma separated dimension ID list [default: 1,-1]
+    S:Dimensions=1,-1
+}
+
+# logging affects both server and client
+logging {
+    # Enables/disables debug logging of the mod [default: false]
+    B:"Enable Debug Logging"=false
+
+    # Enables/disables online version checking [default: true]
+    B:"Enable Online Version Check"=true
+}
+
+# rain options are client side only.  These can be changed by a player to
+# tune some of the mods behavior.
+rain {
+    # Always override Vanilla rain sound even when dimension is blacklisted [default: true]
+    B:"Always Override Sound"=true
+
+    # Factor to apply to rain sound level to adjust [range: 0.0 ~ 1.0, default: 1.0]
+    S
+}
+##+END_EXAMPLE
