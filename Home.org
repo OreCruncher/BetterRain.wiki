@@ -53,3 +53,6 @@ rain {
     S
 }
 #+END_EXAMPLE
+
+**** Notes
++ Dimensions that are black listed will have the Vanilla textures and behavior for rain/snow.  A blacklisted dimension will use the Vanilla textures, and the sound will be Vanilla unless the player has set "Always Override Sound".
