@@ -12,6 +12,8 @@ Rain and snowfall are modified for worlds that are considered "surface worlds". 
 
 As a bonus, desert biomes now have blowing sand and sound when it is raining in the dimension.  Because deserts never had something like this there is an option in the =restructured.cfg= file that allows a player to turn it off.  Sometimes a player likes the solitude of desert and wishes to hide from the elements.  Note that it still does not rain in Savanna biomes.
 
+Keep in mind that this mod alters the *visual* experience of Minecraft and does not alter the *mechanics* of biomes.
+
 **** Commands
 Better Rain has a single command, =/rain=.  It is usable by an OP and can do several things:
 
