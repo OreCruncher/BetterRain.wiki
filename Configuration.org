@@ -1,6 +1,22 @@
 The configuration file for Better Rain can be found in =./minecraft/config/betterrain=.
 
 #+BEGIN_EXAMPLE
+# These settings help determine how the client will apply weather effects to a biome
+biomes {
+
+    override {
+        # Comma separated biome names to apply dust weather effect [default: ]
+        S:Dust=
+
+        # Comma separated biome names to apply NO weather effect [default: ]
+        S:None=
+
+        # Comma separated biome names to apply rain/snow weather effect [default: ]
+        S:Precipitation=
+    }
+
+}
+
 # general options apply to how the server side thread handles the various dimensions.
 # In SMP these do not apply to the client as the server will send information to the
 # client as to how to handle.
