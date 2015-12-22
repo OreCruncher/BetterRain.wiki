@@ -1,5 +1,11 @@
 The configuration file for Better Rain can be found in =./minecraft/config/betterrain=.
 
+The section that needs a bit of explaining is the =biomes.override= section.  These settings allow a player to override what BetterRain thinks about a biome in terms of displaying weather effects.  When BetterRain initializes, it looks through the list of registered biomes to determine how weather should be displayed for a biome.  The rules are fairly simple:
+
+1. If a biome can do lightening (rain) or can snow, it is tagged for Precipitation.  This means that it will rain, or if it cold enough snow.
+1. If a biome name contains "desert", "mesa", or "wasteland" it will be tagged for Dust.
+1. If a biome does not match any of the first two rules, then no weather effect will happen (None).
+
 #+BEGIN_EXAMPLE
 # These settings help determine how the client will apply weather effects to a biome
 biomes {
