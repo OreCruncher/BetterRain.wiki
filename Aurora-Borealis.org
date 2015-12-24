@@ -1,4 +1,38 @@
+*Applies to v0.0.1.6BETA+*
+
 [[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/aurora.png]]
 
+Auroras are special nighttime features that are spawned by BetterRain if a player is standing in a biome that is considered a polar type region.  Examples of such biomes are Taiga and Ice Plains.  Auroras a strictly visual and do not affect game play or mechanics.
+
+An aurora will spawn based on the following conditions:
+
++ There isn't another aurora within 500 blocks of the player.
++ The player is standing in a polar biome.
++ It is nighttime.
+
+In general the aurora spawns north of the current player location.  However, on multiplayer servers it is possible that the aurora can be in a different cardinal direction if it already has spawned because of another player.
+
+Aurora behavior on a client can be customized by the player.  A player can choose to disable auroras independent of the server settings.  Also, a server owner can disable auroras meaning that no players attached to the server will have them.
+
+#+BEGIN_EXAMPLE
+aurora {
+    # Comma separated biome names where Auroras can occur [default: ]
+    S:"Affected Biomes"=
+
+    # Allow Auroras with multiple bands [default: true]
+    B:"Allow Multiples"=true
+
+    # Animate Aurora [default: true]
+    B:Animate=true
+
+    # Whether to enable Aurora processing on server/client [default: true]
+    B:Enabled=true
+
+    # true to keep the aurora at a height above player; false to fix it to an altitude [default: true]
+    B:"Height Player Relative"=true
+}
+#+END_EXAMPLE
+
+Credit has to be given to [[http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1287376-1-4-7-aurora-rubealis-v1-0-1-auroras-in-minecraft][MrRube and his Aurora Rubealis]] mod for 1.4.7 Minecraft.  This mod shaped the functionality within BetterRain and gave good examples of how auroras can work.
 
 Check this [[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/aurora.png][page]] out for why auroras have the colors they do.
