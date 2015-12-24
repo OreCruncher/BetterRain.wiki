@@ -10,7 +10,7 @@ An aurora will spawn based on the following conditions:
 + The player is standing in a polar biome.
 + It is nighttime.
 
-In general the aurora spawns north of the current player location.  However, on multiplayer servers it is possible that the aurora can be in a different cardinal direction if it already has spawned because of another player.
+In general the aurora spawns north of the current player location.  However, on multiplayer servers it is possible that the aurora can be in a different cardinal direction if it already has spawned because of another player.  Auroras are reset/cleared when daytime occurs, and will be newly generated when it again turns night.
 
 Aurora behavior on a client can be customized by the player.  A player can choose to disable auroras independent of the server settings.  Also, a server owner can disable auroras meaning that no players attached to the server will have them.
 
