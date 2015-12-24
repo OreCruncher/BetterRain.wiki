@@ -1,0 +1,4 @@
+[[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/aurora.png]]
+
+
+Check this [[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/aurora.png][page]] out for why auroras have the colors they do.
