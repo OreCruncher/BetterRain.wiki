@@ -1,7 +1,7 @@
 *** Welcome to Better Rain!
-[[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/calm_rain.png][Calm Rain]]
+[[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/calm_rain.png]]
 
-[[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/light_snow.png][Light Snow]]
+[[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/light_snow.png]]
 This mod is based on the [[http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2134067-better-rain-v0-15-bug-fixes][Better Rain mod by Wirsbo]].  Since he hasn't been active I developed a mod based on what he has done.
 
 For those that aren't familiar, this mod will change how rain and snow is experienced on the client in several ways:
@@ -12,7 +12,7 @@ For those that aren't familiar, this mod will change how rain and snow is experi
 
 Rain and snowfall are modified for worlds that are considered "surface worlds".  For regular Minecraft this means that it will only apply to Overworld since neither the Nether or The End experience rainfall.  For modded dimensions if the World returns =true= to =isSurfaceWorld()= Better Rain will apply rain/snow fall mechanics as needed.
 
-[[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/sandstorm.png][Desert Dust]]
+[[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/sandstorm.png]]
 
 As a bonus, desert biomes now have blowing sand and sound when it is raining in the dimension.  Because deserts never had something like this there is an option in the =betterrain.cfg= file that allows a player to turn it off.  Sometimes a player likes the solitude of desert and wishes to hide from the elements.  Note that it still does not rain in Savanna biomes.
 
