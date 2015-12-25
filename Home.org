@@ -14,7 +14,10 @@ As a bonus, desert biomes now have blowing sand and sound when it is raining in 
 Keep in mind that this mod alters the *visual* experience of Minecraft and does not alter the *mechanics* of biomes.
 
 [[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/calm_rain.png]]
+Calm Rain
 [[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/heavy_rain.png]]
+Heavy Rain
 [[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/light_snow.png]]
+Light Snowfall
 [[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/sandstorm.png]]
-
+Blowing Sand
