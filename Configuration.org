@@ -11,7 +11,24 @@ After the automated pass the biomes listed in =betterrain.cfg= are processed in 
 The names in the list are the full name of the biome and they are case sensitive.  A list of the registered biomes can be found in the log file once the Minecraft client has started.
 
 #+BEGIN_EXAMPLE
-# These settings help determine how the client will apply weather effects to a biome
+aurora {
+    # Animate Aurora [default: true]
+    B:Animate=true
+
+    # Whether to enable Aurora processing on server/client [default: true]
+    B:Enabled=true
+
+    # true to keep the aurora at a height above player; false to fix it to an altitude [default: true]
+    B:"Height Player Relative"=true
+
+    # Allow Auroras with multiple bands [default: true]
+    B:"Multiple Bands"=true
+
+    # Comma separated biome names where Auroras can be triggered [default: ]
+    S:"Trigger Biomes"=
+}
+
+
 biomes {
 
     override {
@@ -27,24 +44,22 @@ biomes {
 
 }
 
-# general options apply to how the server side thread handles the various dimensions.
-# In SMP these do not apply to the client as the server will send information to the
-# client as to how to handle.
+
 general {
     # Treat dimension ID list as a black list [default: true]
     B:"Black List"=true
-
-    # Comma separated dimension ID list [default: 1,-1]
-    S:Dimensions=1,-1
 
     # Default maximum rain strength for a dimension [range: 0.0 ~ 1.0, default: 1.0]
     S:"Default Maximum Rain Strength"=1.0
 
     # Default minimum rain strength for a dimension [range: 0.0 ~ 1.0, default: 0.0]
     S:"Default Minimum Rain Strength"=0.0
+
+    # Comma separated dimension ID list [default: 1,-1]
+    S:Dimensions=1,-1
 }
 
-# logging affects both server and client
+
 logging {
     # Enables/disables debug logging of the mod [default: false]
     B:"Enable Debug Logging"=false
@@ -53,17 +68,16 @@ logging {
     B:"Enable Online Version Check"=true
 }
 
-# rain options are client side only.  These can be changed by a player to
-# tune some of the mods behavior.
+
 rain {
     # Always override Vanilla rain sound even when dimension is blacklisted [default: true]
     B:"Always Override Sound"=true
 
-    # Factor to apply to rain sound level to adjust [range: 0.0 ~ 1.0, default: 1.0]
-    S:"Sound Level"=1.0
-
     # Allow desert dust when raining [default: true]
     B:"Desert Dust"=true
+
+    # Factor to apply to rain sound level to adjust [range: 0.0 ~ 1.0, default: 1.0]
+    S:"Sound Level"=1.0
 }
 #+END_EXAMPLE
 
