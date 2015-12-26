@@ -17,12 +17,6 @@ Aurora behavior on a client can be customized by the player.  A player can choos
 
 #+BEGIN_EXAMPLE
 aurora {
-    # Comma separated biome names where Auroras can occur [default: ]
-    S:"Affected Biomes"=
-
-    # Allow Auroras with multiple bands [default: true]
-    B:"Allow Multiples"=true
-
     # Animate Aurora [default: true]
     B:Animate=true
 
@@ -31,6 +25,12 @@ aurora {
 
     # true to keep the aurora at a height above player; false to fix it to an altitude [default: true]
     B:"Height Player Relative"=true
+
+    # Allow Auroras with multiple bands [default: true]
+    B:"Multiple Bands"=true
+
+    # Comma separated biome names where Auroras can be triggered [default: ]
+    S:"Trigger Biomes"=
 }
 #+END_EXAMPLE
 
