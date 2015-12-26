@@ -196,4 +196,4 @@ Credit has to be given to [[http://www.minecraftforum.net/forums/mapping-and-mod
 Check this [[http://ffden-2.phys.uaf.edu/211.fall2000.web.projects/Christina%20Shaw/AuroraColors.html][page]] out for why auroras have the colors they do.
 
 *** Notes
-+ An aurora may not display correctly if you are using an external shader pack.  You will have to a) use the internal shaders, or b) disable auroras in your config.  The problem is a display and does not affect game stability.
++ An aurora may not display correctly if you are using an external shader pack.  You will have to a) use the internal shaders, or b) disable auroras in your config.  The problem is display and does not affect game stability.
