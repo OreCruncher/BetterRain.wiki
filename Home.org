@@ -25,5 +25,5 @@ Light Snowfall
 Blowing Sand
 [[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/sandstorm.png]]
 
-Aurora w/Light Snow
+Aurora w/Calm Snow
 [[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/aurora.png]]
