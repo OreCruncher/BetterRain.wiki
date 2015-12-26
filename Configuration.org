@@ -83,3 +83,4 @@ rain {
 
 **** Notes
 + Dimensions that are black listed will have the Vanilla textures and behavior for rain/snow.  A blacklisted dimension will use the Vanilla textures, and the sound will be Vanilla unless the player has set "Always Override Sound".
++ The Dust and Aurora effects can be disabled by a player by altering the configuration.  This does not affect the server or other players attached.
