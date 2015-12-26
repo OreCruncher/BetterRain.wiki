@@ -7,7 +7,7 @@ Auroras are special nighttime features that are spawned by BetterRain if a playe
 An aurora will spawn based on the following conditions:
 
 + The player's dimension has a sky.
-+ There isn't another aurora within 500 blocks of the player.
++ There isn't another aurora within 400 blocks of the player.
 + The player is standing in a polar biome.
 + It is nighttime.
 
