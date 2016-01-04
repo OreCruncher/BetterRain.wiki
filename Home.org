@@ -5,7 +5,7 @@ This mod is based on the [[http://www.minecraftforum.net/forums/mapping-and-modd
 
 + When it starts to rain in Minecraft, Better Rain generates an intensity value.  This intensity governs things like texture selection, particle effects, sound, and volume while it is raining.
 + Intensity affects normal rainfall as well as snowfall.
-+ Deserts now have dust storms when it is raining.  The intensity determines the type of sand particle texture that is used as well as the thickness of the desert "fog".
++ Deserts have dust storms when it is raining.  The intensity determines the type of sand particle texture that is used as well as the thickness of the desert "fog".
 + Auroras can spawn if a player is standing in a "polar" biome, such as Taiga or Ice Field.  The size, shape, and coloration can change per aurora spawned.
 + As a player moves to higher elevations it gets a little bit hazy.  Haze increases with elevation as well as rain intensity.
 + These atmospheric effects only happen if the dimension has a sky.  This means it doesn't apply to The Nether or The End.
