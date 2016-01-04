@@ -10,7 +10,7 @@ This mod is based on the [[http://www.minecraftforum.net/forums/mapping-and-modd
 + As a player moves to higher elevations it gets a little bit hazy.  Haze increases with elevation as well as rain intensity.
 + These atmospheric effects only happen if the dimension has a sky.  This means it doesn't apply to The Nether or The End.
 
-Keep in mind that this mod alters the *visual* experience of Minecraft and does not alter the *mechanics* of biomes.  The player has a high degree of control and can customize their precipitation experience to suit their temperament.
+Keep in mind that this mod alters the player's *visual* experience in Minecraft and does not alter the *mechanics* of biomes.  The player has a high degree of control and can customize their precipitation experience to suit their temperament.
 
 *** Credits
 + [[http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2134067-better-rain-v0-15-bug-fixes][Better Rain mod by Wirsbo]]
