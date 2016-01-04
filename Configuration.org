@@ -11,6 +11,8 @@ After the automated pass the biomes listed in =betterrain.cfg= are processed in 
 The names in the list are the full name of the biome and they are case sensitive.  A list of the registered biomes can be found in the log file once the Minecraft client has started.
 
 #+BEGIN_EXAMPLE
+# Configuration file
+
 aurora {
     # Animate Aurora [default: true]
     B:Animate=true
@@ -25,7 +27,7 @@ aurora {
     B:"Multiple Bands"=true
 
     # Comma separated biome names where Auroras can be triggered [default: ]
-    S:"Trigger Biomes"=
+    S:"Trigger Biomes"=Plains
 }
 
 
@@ -75,6 +77,15 @@ rain {
 
     # Allow desert dust when raining [default: true]
     B:"Desert Dust"=true
+
+    # Allow desert fog when raining [default: true]
+    B:"Desert Fog"=true
+
+    # Visibility factor to apply to fog (higher is thicker) [range: 0.0 ~ 5.0, default: 1.0]
+    S:"Desert Fog Factor"=1.0
+
+    # Higher the player elevation the more haze that is experienced [default: true]
+    B:"Elevation Haze"=true
 
     # Factor to apply to rain sound level to adjust [range: 0.0 ~ 1.0, default: 1.0]
     S:"Sound Level"=1.0
