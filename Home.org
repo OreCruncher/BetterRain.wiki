@@ -9,6 +9,8 @@ This mod is based on the [[http://www.minecraftforum.net/forums/mapping-and-modd
 + At night Auroras can spawn if a player is standing in a "polar" biome, such as Taiga or Ice Field.  The size, shape, and coloration can change per Aurora spawned.
 + As a player moves to higher elevations it gets a little bit hazy.  Haze increases with elevation as well as rain intensity.
 + These atmospheric effects only happen if the dimension has a sky.  This means it doesn't apply to The Nether or The End.
++ Firejets randomly spawn on top of lava source blocks.
++ Bubblejets randomly spawn at the bottom of oceans and lakes.
 
 Keep in mind that this mod alters the player's *visual* experience in Minecraft and does not alter the *mechanics* of biomes.  The player has a high degree of control and can customize their precipitation experience to suit their temperament.
 
