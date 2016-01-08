@@ -10,7 +10,7 @@ After the automated pass the biomes listed in =betterrain.cfg= are processed in 
 
 The names in the list are the full name of the biome and they are case sensitive.  A list of the registered biomes can be found in the log file once the Minecraft client has started.
 
-Elevation haze and auroras that are at a fixed height relative to a world use the dimensions sea level and sky height properties to determine how to render an effect.  Normally this is OK, but if a mod like Alternate Terrain Generation is being used these values may be too low and could result in auroras colliding into tall mountains or haze getting too thick too soon.
+Elevation haze and auroras that are at a fixed height relative to a world use the sea level and sky height properties of the dimensions world provider to determine how to render an effect.  Normally this is OK, but if a mod like Alternate Terrain Generation is being used these values may be too low and could result in auroras colliding into tall mountains or haze getting too thick too soon.
 
 A player can change what Better Rain uses for sea level and sky height by changing the =Elevations Override= parameter in the =general= section.  As an example,  if Overworld needs the sky height changed to be higher, an entry like =0,64,1024= can be made.  This tells Better Rain that dimension 0 (Overworld) has a sea level of Y=64, and a sky height of Y=1024.
 
