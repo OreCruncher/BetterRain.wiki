@@ -32,3 +32,6 @@ Blowing Sand
 
 Aurora w/Calm Snow
 [[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/aurora.png]]
+
+Firejets in the Nether
+[[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/firejets.png]]
