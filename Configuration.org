@@ -21,10 +21,13 @@ aurora {
     B:Enabled=true
 
     # true to keep the aurora at a height above player; false to fix it to an altitude [default: true]
-    B:"Height Player Relative"=true
+    B:"Height Player Relative"=false
 
     # Allow Auroras with multiple bands [default: true]
     B:"Multiple Bands"=true
+
+    # Number of blocks to say fixed above player if Aurora is player relative [range: 16.0 ~ 2048.0, default: 64.0]
+    S:"Player Fixed Height"=64.0
 
     # Comma separated biome names where Auroras can be triggered [default: ]
     S:"Trigger Biomes"=Plains
@@ -59,6 +62,25 @@ general {
 
     # Comma separated dimension ID list [default: 1,-1]
     S:Dimensions=1,-1
+
+    # Elevation override for dimensions if needed (dimension,sea level,sky height) [default: ]
+    S:"Elevation Overrides" <
+     >
+}
+
+
+jets {
+    # 1-in-N chance per random tick a bubblejet will spawn in water [range: 300 ~ 2147483647, default: 1800]
+    I:"Bubblejet Spawn Chance"=1800
+
+    # Enable bubblejet spawn in water [default: true]
+    B:"Bubblejets Enabled"=true
+
+    # 1-in-N chance per random tick a firejet will spawn on lava blocks [range: 300 ~ 2147483647, default: 1800]
+    I:"Firejet Spawn Chance"=1800
+
+    # Enable firejet spawn on lava blocks [default: true]
+    B:"Firejets Enabled"=true
 }
 
 
@@ -81,11 +103,14 @@ rain {
     # Allow desert fog when raining [default: true]
     B:"Desert Fog"=true
 
-    # Visibility factor to apply to fog (higher is thicker) [range: 0.0 ~ 5.0, default: 1.0]
+    # Visibility factor to apply to desert fog (higher is thicker) [range: 0.0 ~ 5.0, default: 1.0]
     S:"Desert Fog Factor"=1.0
 
     # Higher the player elevation the more haze that is experienced [default: true]
     B:"Elevation Haze"=true
+
+    # Visibility factor to apply to elevation haze (higher is thicker) [range: 0.0 ~ 5.0, default: 1.0]
+    S:"Elevation Haze Factor"=0.5
 
     # Factor to apply to rain sound level to adjust [range: 0.0 ~ 1.0, default: 1.0]
     S:"Sound Level"=1.0
