@@ -88,3 +88,15 @@ Set a biome fog for magical biomes that is blue in color but less dense than swa
 	}
 }
 #+END_EXAMPLE
+
+Make so auroras can trigger when a player is standing in a Plains biome:
+
+#+BEGIN_EXAMPLE
+{
+    "entries":[
+        {
+            "biomeName":"Plains",
+	    "aurora":true
+	}
+}
+#+END_EXAMPLE
