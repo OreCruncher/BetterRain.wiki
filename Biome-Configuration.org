@@ -1,0 +1,1 @@
+*** Applies to 1.7.10-1.0.2.1BETA+ and 1.8.9-1.1.0.3ALPHA+
