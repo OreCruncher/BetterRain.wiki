@@ -18,16 +18,16 @@ In order to define biome options the first thing that needs to be done is to cre
 
 #+BEGIN_EXAMPLE
 {
-	"entries":[
-		{
-			"biomeName":".*",
-			"dust":true,
-			"dustColor":"204,185,102",
-			"fog":true,
-			"fogDensity":0.04,
-			"fogColor":"64,128,64"
-		}
+    "entries":[
+        {
+            "biomeName":".*",
+	    "dust":true,
+	    "dustColor":"204,185,102",
+	    "fog":true,
+	    "fogDensity":0.04,
+	    "fogColor":"64,128,64"
+	}
 		
-	]
+    ]
 }
 #+END_EXAMPLE
