@@ -35,7 +35,7 @@ In order to define biome options the first thing that needs to be done is to cre
 
 In the example above the =biomeName= is ".*".  This is a Java regex expression that essentially matches *any* biome name.  The result of this configuration is that every biome registered with Minecraft will have a dust effect when it is raining, and will have a background fog that is tinted a greenish color.  If you are not familiar with regex the =biomeName= could have been explicit, such as "Swampland".  In this case it would only match a biome that has the exact name of "Swampland".  Internally BetterRain uses a Json config to set the initial state of the biomes in the Biome Registry.  The file can be found [[https://github.com/OreCruncher/BetterRain/blob/master/src/main/resources/assets/betterrain/data/betterrain.json][here]] if you are interested.
 
-Not all parameter values have to be specified.  If they are no present in a config entry BetterRain will continue to use the existing setting.  Do note, though, the higher level =entries= parameter.  This *must* be present for BetterRain to process the file.  As an example this is the minimal do-nothing configuration Json configuration:
+Not all parameter values have to be specified.  If they are not present in a config entry BetterRain will continue to use the existing setting.  Do note, though, the higher level =entries= parameter.  This *must* be present for BetterRain to process the file.  As an example this is the minimal do-nothing configuration Json configuration:
 
 #+BEGIN_EXAMPLE
 {
