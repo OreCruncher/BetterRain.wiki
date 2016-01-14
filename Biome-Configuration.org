@@ -1,1 +1,8 @@
 *** Applies to 1.7.10-1.0.2.1BETA+ and 1.8.9-1.1.0.3ALPHA+
+
+Internally BetterRain has a Biome Registry where it finds information related to background fog and density, fog color, whether the biome can spawn auroras, etc.  A modpack author can override what BetterRain uses in order to provide specific biome effects.
+
+The table below describes the various parameters that can be defined:
+
+|Parameter|Value Type|Comment|
+|---------+----------+-------|
