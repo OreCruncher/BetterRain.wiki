@@ -45,6 +45,8 @@ Not all parameter values have to be specified.  If they are no present in a conf
 }
 #+END_EXAMPLE
 
+The color values are RGB triples.  A good reference chart can be found [[http://www.rapidtables.com/web/color/RGB_Color.htm][here]] to help you decide on colors.
+
 Once the configuration file is created BetterRain needs to be told to process the file during it's initialization.  To do that edit the =betterrain.cfg= file and set the =Config Files= parameter:
 
 #+BEGIN_EXAMPLE
@@ -57,4 +59,32 @@ biomes {
 }
 #+END_EXAMPLE
 
-In this example there are two external configuration files =BoP.json= and =apocalypse.json=.  BetterRain will load and process each of these config files, in order.  This means that it would be possible for =apocalypse.json" to override what =BoP.json= has configured.  This is useful for when someone comes up with general settings in support of a mod (such as Biomes O'Plenty), but wants to make some tweaks to give it an "end of the world" or apocalyptic feel.
+In this example there are two external configuration files =BoP.json= and =apocalypse.json=.  BetterRain will load and process each of these config files, in order.  This means that it would be possible for =apocalypse.json= to override what =BoP.json= has configured.  This is useful for when someone comes up with general settings in support of a mod (such as Biomes O'Plenty), but wants to make some tweaks to give it an "end of the world" or apocalyptic feel.
+
+**** More Examples
+
+Set a general background haze for all biomes.  Good for the wasteland type feel.
+#+BEGIN_EXAMPLE
+{
+    "entries":[
+        {
+            "biomeName":".*",
+	    "fog":true,
+	    "fogDensity":0.04,
+	    "fogColor":"64,64,64"
+	}
+}
+#+END_EXAMPLE
+
+Set a biome fog for magical biomes that is blue in color but less dense than swamps:
+#+BEGIN_EXAMPLE
+{
+    "entries":[
+        {
+            "biomeName":"(?i).*magic.*",
+	    "fog":true,
+	    "fogDensity":0.02,
+	    "fogColor":"0,191,255"
+	}
+}
+#+END_EXAMPLE
