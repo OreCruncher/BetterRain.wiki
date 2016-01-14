@@ -47,6 +47,8 @@ Not all parameter values have to be specified.  If they are no present in a conf
 
 The color values are RGB triples.  A good reference chart can be found [[http://www.rapidtables.com/web/color/RGB_Color.htm][here]] to help you decide on colors.
 
+The selection of a fog density can be a bit tricky.  There is no hard fast calculation that can be performed to determine the best value to use in a given situation.  Selection of the value is trial and error.  By default BetterRain uses a fog density of =0.04=.  Raising this value increases density, were as reducing the value reduces density.  I suggest moving the density by small amounts, like =+/- 0.005= until you get the desired effect.
+
 Once the configuration file is created BetterRain needs to be told to process the file during it's initialization.  To do that edit the =betterrain.cfg= file and set the =Config Files= parameter:
 
 #+BEGIN_EXAMPLE
