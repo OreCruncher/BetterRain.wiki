@@ -103,7 +103,7 @@ Make it so auroras can trigger when a player is standing in a Plains biome:
 }
 #+END_EXAMPLE
 
-Precipitation sucks.  Turn it rain/snow textures and water splashes.  Good for wasteland maps:
+Precipitation sucks.  Turn off rain/snow textures and water splashes.  Good for wasteland maps.  This does not turn off the rain function in Minecraft - just the client side rendering of such effects.
 
 #+BEGIN_EXAMPLE
 {
