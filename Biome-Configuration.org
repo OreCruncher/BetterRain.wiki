@@ -102,3 +102,16 @@ Make it so auroras can trigger when a player is standing in a Plains biome:
 	}
 }
 #+END_EXAMPLE
+
+Precipitation sucks.  Turn it rain/snow textures and water splashes.  Good for wasteland maps:
+
+#+BEGIN_EXAMPLE
+{
+    "entries":[
+        {
+            "biomeName":".*",
+	    "precipitation":false
+	}
+}
+#+END_EXAMPLE
+
