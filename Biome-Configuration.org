@@ -6,3 +6,10 @@ The table below describes the various parameters that can be defined:
 
 |Parameter|Value Type|Comment|
 |---------+----------+-------|
+|precipitation|boolean|Supports rain/snow|
+|dust|boolean|Has dust particles when raining (deserts)|
+|dustColor|String|RGB triple that describes dust fog color|
+|aurora|boolean|Can spawn auroras|
+|fog|boolean|Has background fog effect|
+|fogColor|String|RGB triple that describes background fog color|
+|fogDensity|Float|Number indicating fog density|
