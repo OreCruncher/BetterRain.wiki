@@ -49,7 +49,7 @@ The color values are RGB triples.  A good reference chart can be found [[http://
 
 The selection of a fog density can be a bit tricky.  There is no hard fast calculation that can be performed to determine the best value to use in a given situation.  Selection of the value is trial and error.  By default BetterRain uses a fog density of =0.04=.  Raising this value increases density, were as reducing the value reduces density.  I suggest moving the density by small amounts, like =+/- 0.005= until you get the desired effect.
 
-It is possible to have multiple entries in the config file that match the same biome.  The entries in the file are processed in order, so entries further down in the list can override entries higher in the list.  This makes it possible to do things like "All biomes that look like this have these parameters, except for this one because it is special".  It is possible to accomplish the same effect with regex, but sometimes it is easier to spell it out.
+It is possible to have multiple entries in the config file that match the same biome.  The entries in the file are processed in order, so entries further down in the list can override the effects of entries higher in the list.  This makes it possible to do things like "All biomes that look like this have these parameters, except for this one because it is special".  It is possible to accomplish the same effect with regex, but sometimes it is easier to spell it out.
 
 Once the configuration file is created BetterRain needs to be told to process the file during it's initialization.  To do that edit the =betterrain.cfg= file and set the =Config Files= parameter:
 
