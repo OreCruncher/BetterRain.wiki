@@ -117,3 +117,62 @@ Precipitation sucks.  Turn off rain/snow textures and water splashes.  Good for 
 }
 #+END_EXAMPLE
 
+**** Biome Sounds
+
+*Applies to 1.7.10-1.0.2.4BETA+ and 1.8.9-1.1.0.6BETA+*
+
+A background sound can be played while a player is standing in a biome that is configured for sound.  A biome can be configured with several sound entries.  BetterRain will make a sound selection for a given biome based on current environmental conditions.  A sound will continue to play until the player changes biomes or the conditions for the sound no longer apply.
+
+|Parameter|Value Type|Comment|
+|---------+----------+-------|
+|sound|String|The name of the sound resource to play.|
+|conditions|String|A Java regex expression that match the condition for playing.|
+|volume|float|The volume level at which to play the sound.|
+|pitch|float|The pitch to use when playing the sound.|
+
+Before we got into the nitty gritty details here are some examples from the internal BetterRain configuration Json:
+
+#+BEGIN_EXAMPLE
+	{
+		"biomeName":"(?i)(.*swamp.*)",
+		"fog":true,
+		"fogColor":"64,128,64",
+		"fogDensity":0.04
+	},
+	{
+		"biomeName":"(?i)(?!.*dead.*)(.*swamp.*)",
+		"sounds":[
+			{
+				"sound":"betterrain:crickets",
+				"volume":0.1
+			}
+			
+		]
+		
+	},
+#+END_EXAMPLE
+
+These two entries configure biomes that contain the character sequence =swamp=.  The first entry configures all biomes that contain the sequence =swamp= to have fog of a greenish tint and density of =0.04=.  The second entry defines a single sound that is to be played in all =swamp= biomes that do not have the character sequence of =dead= in the name (i.e. doesn't apply to a Dead Swamp).
+
+Here is another example for forest like biomes:
+
+#+BEGIN_EXAMPLE
+	{
+		"biomeName":"(?i)(?!.*dead.*|.*flower.*|.*fungi.*|.*frost.*)(.*forest.*|.*cherry.*|.*orchard.*)",
+		"sounds":[
+			{
+				"sound":"betterrain:forest",
+				"conditions":"(?i)(?!.*raining.*).*day.*"
+			},
+			{
+				"sound":"betterrain:crickets",
+				"conditions":"(?i)(?!.*raining.*).*night.*",
+				"volume":0.1
+			}
+			
+		]
+		
+	},
+#+END_EXAMPLE
+
+This rule matches all biomes that have =forest=, =cherry=, and =orchard= in their name excepting those that have =dead=, =flower=, =fungi=, or =frost=.  Two sounds are configured, one that plays =betterrain:forest= sound during the day if it is not raining, and the other is for =betterrain:crickets= if it is at night and not raining.
