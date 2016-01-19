@@ -132,7 +132,7 @@ A background sound can be played while a player is standing in a biome that is c
 |volume|float|The volume level at which to play the sound.|
 |pitch|float|The pitch to use when playing the sound.|
 
-Before we got into the nitty gritty details here are some examples from the internal BetterRain configuration Json:
+Before we get into the nitty gritty details here are some examples from the internal BetterRain configuration Json:
 
 #+BEGIN_EXAMPLE
 	{
