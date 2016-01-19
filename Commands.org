@@ -5,5 +5,6 @@ Better Rain has a single command, =/rain=.  It is usable by an OP and can do sev
 + =/rain reset= Resets rain and thunder state of the current dimension.  Should be pointed out that the rain timer is randomized during this process unlike when /toggledownfall is used.
 + =/rain setmin= Sets the minimum bound for rain intensity for when rain starts.
 + =/rain setmax= Sets the maximum bound for rain intensity for when rain starts.
++ =/rain reload= Reloads biome configuration files. (1.7.10-1.0.2.4BETA+ / 1.8.9-1.1.0.6BETA+)
 
 Note that rain is started and stopped by using =/toggledownfall=.
