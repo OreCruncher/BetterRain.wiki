@@ -221,5 +221,5 @@ This entry will cause currently configured sound information to be removed from 
 + Use =(?i)= to ignore letter case.  Example: "(?i)swamp" will match "Swamp" and "swamp".
 + To do a =not= style match use =(?!)=.  Example: "(?!Swamp)" will match any string that is not "Swamp".
 + Use =|= to do an OR.  Example: "This|That" will match strings "This" or "That".
-+ Combine the above together to form complex criteria matching.  Example: "(?i)(?!.*swamp.*)(.*wet.*)" will match any string containing "wet" but does not include "swamp".  The comparison is made ignoring case.
++ Combine the above together to form complex criteria matching.  Example: "(?i)(?!.*swamp.*)(.*wet.*|.*smelly.*)" will match any string containing "wet" or "smelly", but does not include "swamp".  The comparison is made ignoring case.
 + More detailed regex information can be found on the [[https://docs.oracle.com/javase/7/docs/api/java/util/regex/Pattern.html][Java website]].
