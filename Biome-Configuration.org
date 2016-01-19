@@ -14,6 +14,8 @@ The table below describes the various parameters that can be defined:
 |fog|boolean|Has background fog effect|
 |fogColor|String|RGB triple that describes background fog color|
 |fogDensity|Float|Number indicating fog density|
+|sounds|List|List of sounds configured for the biome.  See below.|
+|soundReset|Boolean|Tells BetterRain to reset any existing sound list for the biome.|
 
 In order to define biome options the first thing that needs to be done is to create a Json file in the =./minecraft/config/betterrain/= configuration directory.  It is a normal text file but has a specific Json syntax that must be followed.  Here is an example of such a file:
 
@@ -175,6 +177,38 @@ Here is another example for forest like biomes:
 	},
 #+END_EXAMPLE
 
-This rule matches all biomes that have =forest=, =cherry=, and =orchard= in their name excepting those that have =dead=, =flower=, =fungi=, or =frost=.  Two sounds are configured, one that plays =betterrain:forest= sound during the day if it is not raining, and the other is for =betterrain:crickets= if it is at night and not raining.
+This rule matches all biomes that have =forest=, =cherry=, and =orchard= in their name excepting those that have =dead=, =flower=, =fungi=, or =frost=.  Two sounds are configured, one that plays =betterrain:forest= sound during the day if it is not raining, and the other is for =betterrain:crickets= if it is at night and not raining.  The sound entries in this list are processed in order, so the first sound to match the specific conditions will be selected.
 
 ****** Sound
+This value determines what sound to play.  It is in a ResourceString format.  As an example, "betterrain:crickets" tells Minecraft to play the sound "crickets" from the mod "betterrain".  This can be any valid sound reference, whether it is frmo Minecraft, BetterRain, or another mod.  For example, if you want to play the Minecart movement sound you could use "minecraft:minecart.base", or want to use the Minecraft flame sound "minecraft:fire.fire".
+
+****** Conditions
+Currently there are three conditions that could occur singly or in combination: "day", "night", and "raining".  The =conditions= regular expression operates on a string that is built with these tokens.  For example, if it is daytime and is raining the condition string the regex will operate on is "day raining".  If the sound =conditions= regex matches the condition string the sound will be selected for play.
+
+****** Volume
+Normally a sound will be played at a volume of 1.0F as a default.  Sometimes the supplied sound is too loud so specifying a lower volume would be appropriate.  You will have to experiment to find the right value for the sound you are playing.
+
+****** Pitch
+Pitch will raise or lower the pitch of the sound.  Typically lowering the pitch makes the sound "deeper", and raising will make it more "shallow".  For example, BetterRain uses the regular beach wave noise for Deep Ocean by lowering the pitch to make it deeper to match the deep water.
+
+****** SoundReset
+Sometimes a modpack author wants to reset the sound configuration for a biome before setting up new ones.  To do this specified =soundReset= in the biome record before defining new sounds.  For example:
+
+#+BEGIN_EXAMPLE
+{
+    "entries":[
+        {
+            "biomeName":".*",
+            "soundReset":true,
+            "sounds":[
+                {
+                    "sound":"betterrain:wind",
+                    "volume":0.3
+                }
+            ]
+	}
+    ]
+}
+#+END_EXAMPLE
+
+This entry will cause currently configured sound information to be removed from all biomes.  After that, a new sound will be defined for each, in this case a "betterrain:wind" sound that will play at a low volume regardless of the current conditions.
