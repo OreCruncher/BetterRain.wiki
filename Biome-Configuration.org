@@ -176,3 +176,5 @@ Here is another example for forest like biomes:
 #+END_EXAMPLE
 
 This rule matches all biomes that have =forest=, =cherry=, and =orchard= in their name excepting those that have =dead=, =flower=, =fungi=, or =frost=.  Two sounds are configured, one that plays =betterrain:forest= sound during the day if it is not raining, and the other is for =betterrain:crickets= if it is at night and not raining.
+
+****** Sound
