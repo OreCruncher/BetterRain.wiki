@@ -2,6 +2,8 @@
 
 Internally BetterRain has a Biome Registry where it finds information related to background fog and density, fog color, whether the biome can spawn auroras, etc.  A modpack author can override what BetterRain uses in order to provide specific biome effects.
 
+*NOTE: Starting with 1.7.10-1.0.2.4BETA+ / 1.8.9-1.1.0.6BETA+ the =/rain= command has an option =reload=.  This allows you to reload biome config files without having to exit Minecraft.  However, if you create a new one and add it to the =betterrain.cfg= file you will still need to restart Minecraft.*
+
 The table below describes the various parameters that can be defined:
 
 |Parameter|Value Type|Comment|
