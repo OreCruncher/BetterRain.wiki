@@ -1,12 +1,14 @@
-The configuration file for Better Rain can be found in =./minecraft/config/betterrain=.
+*NOTE: This page it out of date related to the current BETA releases.  It needs a lot of work.*
 
-The section that needs a bit of explaining is the =biomes.override= section.  These settings allow a player to override what BetterRain thinks about a biome in terms of displaying weather effects.  When BetterRain initializes, it looks through the list of registered biomes to determine how weather should be displayed for a biome.  The rules are fairly simple:
+The configuration file for Dynamic Surroundings can be found in =./minecraft/config/dsurround=.
+
+The section that needs a bit of explaining is the =biomes.override= section.  These settings allow a player to override what Dynamic Surroundings thinks about a biome in terms of displaying weather effects.  When Dynamic Surroundings initializes, it looks through the list of registered biomes to determine how weather should be displayed for a biome.  The rules are fairly simple:
 
 1. If a biome can do lightening (rain) or can snow, it is tagged for Precipitation.  This means that it will rain, or if it cold enough snow.  Otherwise...
 1. If a biome name contains "desert", "mesa", or "wasteland" it will be tagged for Dust.  For this compare the case of the name is ignored.  Otherwise...
 1. If a biome does not match any of the first two rules, then no weather effect will happen (None).
 
-After the automated pass the biomes listed in =betterrain.cfg= are processed in Precipitation/Dust/None order.  If a biome shows up in more than one of these lists the last one wins.  Using these lists it is possible to have a rain effect in a desert. :)
+After the automated pass the biomes listed in =dsurround.cfg= are processed in Precipitation/Dust/None order.  If a biome shows up in more than one of these lists the last one wins.  Using these lists it is possible to have a rain effect in a desert. :)
 
 The names in the list are the full name of the biome and they are case sensitive.  A list of the registered biomes can be found in the log file once the Minecraft client has started.
 
