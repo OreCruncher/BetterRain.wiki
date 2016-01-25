@@ -30,7 +30,7 @@ In order to define dimension options the first thing that needs to be done is to
 }
 #+END_EXAMPLE
 
-In this example, the dimension that is being configured is -1 (The Nether).  Weather effects are turned on, haze is disabled, auroras are disabled, and seaLevel is defined to be 0 so that the dust weather effect can render to make it foggy when it is raining.
+In this example, the dimension that is being configured is -1 (The Nether).  Weather effects are turned on, elevation haze is disabled, auroras are disabled, and seaLevel is defined to be 0 so that the dust weather effect can render to make it foggy when it is raining.
 
 Once the configuration file is created Dynamic Surroundings needs to be told to process the file during it's initialization.  To do that edit the =dsurround.cfg= file and set the =Config Files= parameter:
 
