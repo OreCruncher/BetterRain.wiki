@@ -7,10 +7,10 @@ The table below describes the various parameters that can be defined:
 |Parameter|Value Type|Comment|
 |---------+----------+-------|
 |dimId|Integer|The ID of the dimension the parameters apply.|
-|seaLevel|Integer|The Y block coordinate that defines sea level.|
-|skyHeight|Integer|The Y block coordinate that defines larges Y for building.|
+|seaLevel|Integer|The Y block coordinate that defines sea level.  Only affects Dynamic Surroundings!|
+|skyHeight|Integer|The Y block coordinate that defines larges Y for building.  Only affects Dynamic Surroundings!|
 |cloudHeight|Integer|The Y block coordinate that is considered the cloud layer.|
-|haze|Boolean|Whether to allow haze effect in the dimension.|
+|haze|Boolean|Whether to allow elevation haze effect in the dimension.|
 |aurora|Boolean|Whether to allow auroras in the dimension.|
 |weather|Boolean|Whether to allow weather effects in the dimension.|
 
