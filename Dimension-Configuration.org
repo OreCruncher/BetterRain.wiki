@@ -1,5 +1,3 @@
-*Applies to 1.7.0-1.0.3.0BETA and 1.8.9-1.1.1.0BETA*
-
 Internally Dynamic Surroundings has a Dimension Registry where it keeps information related to how it should operate for a dimension. A modpack author can override what Dynamic Surroundings uses in order to provide specific dimension behaviors.
 
 The table below describes the various parameters that can be defined:
