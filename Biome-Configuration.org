@@ -14,8 +14,13 @@ The table below describes the various parameters that can be defined:
 |fog|boolean|Has background fog effect|
 |fogColor|String|RGB triple that describes background fog color|
 |fogDensity|Float|Number indicating fog density|
-|sounds|List|List of sounds configured for the biome.  See below.  Applies to 1.7.10-1.0.2.4BETA+ and 1.8.9-1.1.0.6BETA+|
-|soundReset|Boolean|Tells Dynamic Surroundings to reset any existing sound list for the biome.  Applies to 1.7.10-1.0.2.4BETA+ and 1.8.9-1.1.0.6BETA+|
+|sounds|List|List of sounds configured for the biome.  See below.|
+|soundReset|Boolean|Tells Dynamic Surroundings to reset any existing sound list for the biome.|
+
+*For the CAVERNS release*
+|Parameter|Value Type|Comment|
+|---------+----------+-------|
+|spotSoundChance|Integer|1-in-N chance per tick of triggering spot sound.|
 
 In order to define biome options the first thing that needs to be done is to create a Json file in the =./minecraft/config/dsurround/= configuration directory.  It is a normal text file but has a specific Json syntax that must be followed.  Here is an example of such a file:
 
