@@ -1,20 +1,4 @@
-*NOTE: This page it out of date related to the current BETA releases.  It needs a lot of work.*
-
 The configuration file for Dynamic Surroundings can be found in =./minecraft/config/dsurround=.
-
-The section that needs a bit of explaining is the =biomes.override= section.  These settings allow a player to override what Dynamic Surroundings thinks about a biome in terms of displaying weather effects.  When Dynamic Surroundings initializes, it looks through the list of registered biomes to determine how weather should be displayed for a biome.  The rules are fairly simple:
-
-1. If a biome can do lightening (rain) or can snow, it is tagged for Precipitation.  This means that it will rain, or if it cold enough snow.  Otherwise...
-1. If a biome name contains "desert", "mesa", or "wasteland" it will be tagged for Dust.  For this compare the case of the name is ignored.  Otherwise...
-1. If a biome does not match any of the first two rules, then no weather effect will happen (None).
-
-After the automated pass the biomes listed in =dsurround.cfg= are processed in Precipitation/Dust/None order.  If a biome shows up in more than one of these lists the last one wins.  Using these lists it is possible to have a rain effect in a desert. :)
-
-The names in the list are the full name of the biome and they are case sensitive.  A list of the registered biomes can be found in the log file once the Minecraft client has started.
-
-Elevation haze and auroras that are at a fixed height relative to a world use the sea level and sky height properties of the dimensions world provider to determine how to render an effect.  Normally this is OK, but if a mod like Alternate Terrain Generation is being used these values may be too low and could result in auroras colliding into tall mountains or haze getting too thick too soon.
-
-A player can change what Better Rain uses for sea level and sky height by changing the =Elevations Override= parameter in the =general= section.  As an example,  if Overworld needs the sky height changed to be higher, an entry like =0,64,1024= can be made.  This tells Better Rain that dimension 0 (Overworld) has a sea level of Y=64, and a sky height of Y=1024.
 
 #+BEGIN_EXAMPLE
 # Configuration file
@@ -27,7 +11,7 @@ aurora {
     B:Enabled=true
 
     # true to keep the aurora at a height above player; false to fix it to an altitude [default: true]
-    B:"Height Player Relative"=false
+    B:"Height Player Relative"=true
 
     # Allow Auroras with multiple bands [default: true]
     B:"Multiple Bands"=true
@@ -35,43 +19,48 @@ aurora {
     # Number of blocks to say fixed above player if Aurora is player relative [range: 16.0 ~ 2048.0, default: 64.0]
     S:"Player Fixed Height"=64.0
 
-    # Comma separated biome names where Auroras can be triggered [default: ]
-    S:"Trigger Biomes"=Plains
+    # Number of blocks north of player location to spawn an aurora [range: 0 ~ 200, default: 150]
+    I:"Spawn Offset"=150
 }
-
 
 biomes {
-
-    override {
-        # Comma separated biome names to apply dust weather effect [default: ]
-        S:Dust=
-
-        # Comma separated biome names to apply NO weather effect [default: ]
-        S:None=
-
-        # Comma separated biome names to apply rain/snow weather effect [default: ]
-        S:Precipitation=
-    }
-
+    # Configuration files for configuring Biome Registry [default: ]
+    S:"Config Files" <
+     >
 }
 
+dimensions {
+    # Configuration files for configuring Dimension Registry [default: ]
+    S:"Config Files" <
+     >
+}
+
+fog {
+    # Enable biome specific fog density and color [default: true]
+    B:"Biome Fog"=true
+
+    # Allow desert fog when raining [default: true]
+    B:"Desert Fog"=true
+
+    # Visibility factor to apply to desert fog (higher is thicker) [range: 0.0 ~ 5.0, default: 1.0]
+    S:"Desert Fog Factor"=1.0
+
+    # Higher the player elevation the more haze that is experienced [default: true]
+    B:"Elevation Haze"=true
+
+    # Visibility factor to apply to elevation haze (higher is thicker) [range: 0.0 ~ 5.0, default: 1.0]
+    S:"Elevation Haze Factor"=1.0
+}
 
 general {
-    # Treat dimension ID list as a black list [default: true]
-    B:"Black List"=true
-
     # Default maximum rain strength for a dimension [range: 0.0 ~ 1.0, default: 1.0]
     S:"Default Maximum Rain Strength"=1.0
 
     # Default minimum rain strength for a dimension [range: 0.0 ~ 1.0, default: 0.0]
     S:"Default Minimum Rain Strength"=0.0
 
-    # Comma separated dimension ID list [default: 1,-1]
-    S:Dimensions=1,-1
-
-    # Elevation override for dimensions if needed (dimension,sea level,sky height) [default: ]
-    S:"Elevation Overrides" <
-     >
+    # Block radius/range around player for special effect application [range: 8 ~ 32, default: 16]
+    I:"Special Effect Range"=16
 }
 
 
@@ -99,6 +88,12 @@ logging {
 }
 
 
+player {
+    # Suppress player's potion particles from rendering [default: false]
+    B:"Suppress Potion Particles"=true
+}
+
+
 rain {
     # Always override Vanilla rain sound even when dimension is blacklisted [default: true]
     B:"Always Override Sound"=true
@@ -106,23 +101,62 @@ rain {
     # Allow desert dust when raining [default: true]
     B:"Desert Dust"=true
 
-    # Allow desert fog when raining [default: true]
-    B:"Desert Fog"=true
-
-    # Visibility factor to apply to desert fog (higher is thicker) [range: 0.0 ~ 5.0, default: 1.0]
-    S:"Desert Fog Factor"=1.0
-
-    # Higher the player elevation the more haze that is experienced [default: true]
-    B:"Elevation Haze"=true
-
-    # Visibility factor to apply to elevation haze (higher is thicker) [range: 0.0 ~ 5.0, default: 1.0]
-    S:"Elevation Haze Factor"=0.5
+    # Reset rain/thunder when all players sleep [default: true]
+    B:"Reset Rain on Sleep"=true
 
     # Factor to apply to rain sound level to adjust [range: 0.0 ~ 1.0, default: 1.0]
     S:"Sound Level"=1.0
 }
+
+sound {
+    # Enable biome sounds [default: true]
+    B:"Enable Biome Sounds"=true
+
+    "ice cracking" {
+        # 1-in-N chance for sound spawn [range: 1 ~ 2147483647, default: 10000]
+        I:Chance=10000
+
+        # Enable client side sound effect [default: true]
+        B:Enabled=true
+
+        # Factor to apply to sound volume [range: 0.0 ~ 5.0, default: 1.0]
+        S:"Scaling Factor"=1.0
+    }
+
+    "frog croaks" {
+        # 1-in-N chance for sound spawn [range: 1 ~ 2147483647, default: 25]
+        I:Chance=25
+
+        # Enable client side sound effect [default: true]
+        B:Enabled=true
+
+        # Factor to apply to sound volume [range: 0.0 ~ 5.0, default: 1.0]
+        S:"Scaling Factor"=1.0
+    }
+
+    "redstone ore" {
+        # 1-in-N chance for sound spawn [range: 1 ~ 2147483647, default: 100]
+        I:Chance=100
+
+        # Enable client side sound effect [default: true]
+        B:Enabled=true
+
+        # Factor to apply to sound volume [range: 0.0 ~ 5.0, default: 1.0]
+        S:"Scaling Factor"=1.0
+    }
+
+    "soul sand" {
+        # 1-in-N chance for sound spawn [range: 1 ~ 2147483647, default: 8000]
+        I:Chance=8000
+
+        # Enable client side sound effect [default: true]
+        B:Enabled=true
+
+        # Factor to apply to sound volume [range: 0.0 ~ 5.0, default: 1.0]
+        S:"Scaling Factor"=1.0
+    }
+}
 #+END_EXAMPLE
 
 **** Notes
-+ Dimensions that are black listed will have the Vanilla textures and behavior for rain/snow.  A blacklisted dimension will use the Vanilla textures, and the sound will be Vanilla unless the player has set "Always Override Sound".
 + The Dust and Aurora effects can be disabled by a player by altering the configuration.  This does not affect the server or other players attached.
