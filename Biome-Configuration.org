@@ -227,6 +227,9 @@ This entry will cause currently configured sound information to be removed from 
 ****** Spot (CAVERNS release)
 Indicates the sound is a spot sound.  Spot sounds randomly occur when a player stands in the biome.  The frequency of this occurrence is determined by the =spotSoundChance= setting for the biome.  Like background biome sounds, multiple spot sounds can be configured along with conditions.  If more than one spot sound is configured and eligible for play, Dynamic Surrounds will randomly select one for play.
 
+*** Spot Sounds (CAVERNS release)
+A spot sound is a non-repeating sound that has a random chance of playing while a player is present in a biome.  While a biome sound can be thought of as background audible ambiance/theme for a biome, a spot sound is more like punctuation.  For example a Jungle could have a biome sound that gives the sense of leaves moving in the breeze and the scurrying/noise of small creatures within the leaf canopy.  To accent this experience jaguar growls could be introduced as spot sound.  The growl would randomly play while the player is present in a Jungle, but it is not part of the sound track.  Another example is an owl hooting in a Forest at night while the crickets chirp.
+
 *** Java regex Notes
 + The period =.= is a special operator meaning "any character".  The asterisk =*= is another operator meaning "zero or more".  So when you see something like ".*swamp" it means "swamp that can have zero or more characters in front of it".
 + The plus =+= is another operator.  Since some biomes have the =+= character in the name to reference it in a regex expression you must escape it by using a couple of backslash characters: "\\\\+".
