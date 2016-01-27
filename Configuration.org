@@ -1,4 +1,4 @@
-The configuration file for Dynamic Surroundings can be found in =./minecraft/config/dsurround=.  Please note that other configuration options are available using the [[Biome Configuration][https://github.com/OreCruncher/BetterRain/wiki/Biome-Configuration]] and [[Dimension Configuration][https://github.com/OreCruncher/BetterRain/wiki/Dimension-Configuration]] systems.
+The configuration file for Dynamic Surroundings can be found in =./minecraft/config/dsurround=.  Please note that other configuration options are available using the [[https://github.com/OreCruncher/BetterRain/wiki/Biome-Configuration][Biome Configuration]] and [[https://github.com/OreCruncher/BetterRain/wiki/Dimension-Configuration][Dimension Configuration]] systems.
 
 #+BEGIN_EXAMPLE
 # Configuration file
