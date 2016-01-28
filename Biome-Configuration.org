@@ -142,6 +142,7 @@ A background sound can be played while a player is standing in a biome that is c
 |Parameter|Value Type|Comment|
 |---------+----------+-------|
 |spot|Boolean|Indicates the sound is a spot sound.|
+|weight|Integer|Selection weight of the spot sound if more than one can be selected.|
 ------------------------------
 Before we get into the nitty gritty details here are some examples from the internal Dynamic Surroundings configuration Json:
 
@@ -226,6 +227,9 @@ This entry will cause currently configured sound information to be removed from 
 
 ****** Spot (CAVERNS release)
 Indicates the sound is a spot sound.  Spot sounds randomly occur when a player stands in the biome.  The frequency of this occurrence is determined by the =spotSoundChance= setting for the biome.  Like background biome sounds, multiple spot sounds can be configured along with conditions.  If more than one spot sound is configured and eligible for play, Dynamic Surrounds will randomly select one for play.
+
+****** Weight (CAVERNS release)
+Specifies the relative weight of a particular sound when a random selection can be made.  The higher the weight the higher the likelyhood of selection.  Selection behavior of a sound is similar to the weighted selections from Minecraft's chest content tables.  If a weight is not specified a value of 10 is assumed.
 
 *** Spot Sounds (CAVERNS release)
 A spot sound is a non-repeating sound that has a random chance of playing while a player is present in a biome.  While a biome sound can be thought of as background audible ambiance/theme for a biome, a spot sound is more like punctuation.  For example a Jungle could have a biome sound that gives the sense of leaves moving in the breeze and the scurrying/noise of small creatures within the leaf canopy.  To accent this experience jaguar growls could be introduced as spot sound.  The growl would randomly play while the player is present in a Jungle, but it is not part of the sound track.  Another example is an owl hooting in a Forest at night while the crickets chirp.
