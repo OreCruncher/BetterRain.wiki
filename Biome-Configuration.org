@@ -240,9 +240,9 @@ A fake biome is similar to a fake player in that they really don't exist, but se
 |---------+-------|
 |Underground|Biome for when a players Y value is several blocks below the defined sea level for the dimension.|
 |Inside|Player is not underground and there are sufficient blocks above their head to be considered inside a structure.|
-|UnderOCN|Underwater in an Ocean biome. ("(?i)(?!.*deep.*)(.*ocean.*&#124;.*kelp.*&#124;.*coral.*)")|
-|UnderDOCN|Underwater in a Deep Ocean biome. ("(?i).*deep.*ocean.*&#124;.*abyss.*")|
-|UnderRVR|Underwater in a River biome. ("(?i).*river.*")|
+|UnderOCN|Underwater in an Ocean biome. (`(?i)(?!.*deep.*)(.*ocean.*|.*kelp.*&#124;.*coral.*)`)|
+|UnderDOCN|Underwater in a Deep Ocean biome. (`(?i).*deep.*ocean.*|.*abyss.*`)|
+|UnderRVR|Underwater in a River biome. (`(?i).*river.*`)|
 |Underwater|Underwater and the player is not in an Ocean, Deep Ocean, or River biome.|
 
 *** Java regex Notes
