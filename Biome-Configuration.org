@@ -234,6 +234,16 @@ Specifies the relative weight of a particular sound when a random selection can 
 *** Spot Sounds (CAVERNS release)
 A spot sound is a non-repeating sound that has a random chance of playing while a player is present in a biome.  While a biome sound can be thought of as background audible ambiance/theme for a biome, a spot sound is more like punctuation.  For example a Jungle could have a biome sound that gives the sense of leaves moving in the breeze and the scurrying/noise of small creatures within the leaf canopy.  To accent this experience jaguar growls could be introduced as spot sound.  The growl would randomly play while the player is present in a Jungle, but it is not part of the sound track.  Another example is an owl hooting in a Forest at night while the crickets chirp.
 
+*** Fake Biomes (CAVERNS/WATER release)
+A fake biome is similar to a fake player in that they really don't exist, but serve as a proxy for getting things done.  In the case of fake biomes Dynamic Surroundings will use them to better refine the players locale for the purposes of configuring environmental effects.  Fake biomes do not show up in the regular Minecraft/Forge biome listings - they are strictly internal to Dynamic Surroundings.
+|Name|Comment|
+|---------+-------|
+|Underground|Biome for when a players Y value is several blocks below the defined sea level for the dimension.|
+|Inside|Player is not underground and there are sufficient blocks above their head to be considered inside a structure.|
+|UnderOCN|Underwater in an Ocean biome. ("(?i)(?!.*deep.*)(.*ocean.*|.*kelp.*|.*coral.*)")|
+|UnderDOCN|Underwater in a Deep Ocean biome. ("(?i).*deep.*ocean.*|.*abyss.*")|
+|UnderRVR|Underwater in a River biome. ("(?i).*river.*")|
+|Underwater|Underwater and they player is not in an Ocean, Deep Ocean, or River biome.|
 *** Java regex Notes
 + The period =.= is a special operator meaning "any character".  The asterisk =*= is another operator meaning "zero or more".  So when you see something like ".*swamp" it means "swamp that can have zero or more characters in front of it".
 + The plus =+= is another operator.  Since some biomes have the =+= character in the name to reference it in a regex expression you must escape it by using a couple of backslash characters: "\\\\+".
