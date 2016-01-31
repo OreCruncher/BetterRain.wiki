@@ -99,27 +99,6 @@ Pitch will raise or lower the pitch of the sound.  Typically lowering the pitch 
 ****** Variable
 Sometimes you have a single source sound, but want to vary the pitch when played.  An example of this is the frog croak of the water lily.  The croak is a single sound within the mod, but by varying the pitch it can give the impression of a small frog (higher pitch), or a bigger frog (lower pitch).
 
-#+BEGIN_EXAMPLE
-{
-    "entries":[
-        {
-            "biomeName":".*",
-            "soundReset":true,
-            "sounds":[
-                {
-                    "sound":"dsurround:wind",
-                    "volume":0.3
-                }
-            ]
-	}
-    ]
-}
-#+END_EXAMPLE
-
-This entry will cause currently configured sound information to be removed from all biomes.  After that, a new sound will be defined for each, in this case a "dsurround:wind" sound that will play at a low volume regardless of the current conditions.
-
-****** Spot (CAVERNS release)
-Indicates the sound is a spot sound.  Spot sounds randomly occur when a player stands in the biome.  The frequency of this occurrence is determined by the =spotSoundChance= setting for the biome.  Like background biome sounds, multiple spot sounds can be configured along with conditions.  If more than one spot sound is configured and eligible for play, Dynamic Surrounds will randomly select one for play.
-
-****** Weight (CAVERNS release)
+****** Weight
 Specifies the relative weight of a particular sound when a random selection can be made.  The higher the weight the higher the likelyhood of selection.  Selection behavior of a sound is similar to the weighted selections from Minecraft's chest content tables.  If a weight is not specified a value of 10 is assumed.
+
