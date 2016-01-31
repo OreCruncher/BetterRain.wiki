@@ -71,3 +71,55 @@ block {
 #+END_EXAMPLE
 
 In this example the =chisel.json= more than likely has configuration settings for world gen blocks like limestone so that dust motes can drop.
+
+**** Sounds
+The sound configuration for blocks is similar to that of biomes.  There are some parameters that will be different, such as "variable".
+
+|Parameter|Value Type|Comment|
+|---------+----------+-------|
+|sound|String|The name of the sound resource to play.|
+|conditions|String|A Java regex expression that match the condition for playing.|
+|volume|float|The volume level at which to play the sound.|
+|pitch|float|The pitch to use when playing the sound.|
+|variable|Boolean|The pitch will vary slightly for each play.|
+|weight|Integer|Selection weight of the spot sound if more than one can be selected.|
+
+****** Sound
+This value determines what sound to play.  It is in a ResourceString format.  As an example, "dsurround:crickets" tells Minecraft to play the sound "crickets" from the mod "dsurround".  This can be any valid sound reference, whether it is from Minecraft, Dynamic Surroundings, or another mod.  For example, if you want to play the Minecart movement sound you could use "minecraft:minecart.base", or want to use the Minecraft flame sound "minecraft:fire.fire".
+
+****** Conditions
+Currently there are three conditions that could occur singly or in combination: "day", "night", and "raining".  The =conditions= regular expression operates on a string that is built with these tokens.  For example, if it is daytime and is raining the condition string the regex will operate on is "day raining".  If the sound =conditions= regex matches the condition string the sound will be selected for play.
+
+****** Volume
+Normally a sound will be played at a volume of 1.0F as a default.  Sometimes the supplied sound is too loud so specifying a lower volume would be appropriate.  You will have to experiment to find the right value for the sound you are playing.
+
+****** Pitch
+Pitch will raise or lower the pitch of the sound.  Typically lowering the pitch makes the sound "deeper", and raising will make it more "shallow".  For example, Dynamic Surroundings uses the regular beach wave noise for Deep Ocean by lowering the pitch to make it deeper to match the deep water.
+
+****** Variable
+Sometimes you have a single source sound, but want to vary the pitch when played.  An example of this is the frog croak of the water lily.  The croak is a single sound within the mod, but by varying the pitch it can give the impression of a small frog (higher pitch), or a bigger frog (lower pitch).
+
+#+BEGIN_EXAMPLE
+{
+    "entries":[
+        {
+            "biomeName":".*",
+            "soundReset":true,
+            "sounds":[
+                {
+                    "sound":"dsurround:wind",
+                    "volume":0.3
+                }
+            ]
+	}
+    ]
+}
+#+END_EXAMPLE
+
+This entry will cause currently configured sound information to be removed from all biomes.  After that, a new sound will be defined for each, in this case a "dsurround:wind" sound that will play at a low volume regardless of the current conditions.
+
+****** Spot (CAVERNS release)
+Indicates the sound is a spot sound.  Spot sounds randomly occur when a player stands in the biome.  The frequency of this occurrence is determined by the =spotSoundChance= setting for the biome.  Like background biome sounds, multiple spot sounds can be configured along with conditions.  If more than one spot sound is configured and eligible for play, Dynamic Surrounds will randomly select one for play.
+
+****** Weight (CAVERNS release)
+Specifies the relative weight of a particular sound when a random selection can be made.  The higher the weight the higher the likelyhood of selection.  Selection behavior of a sound is similar to the weighted selections from Minecraft's chest content tables.  If a weight is not specified a value of 10 is assumed.
