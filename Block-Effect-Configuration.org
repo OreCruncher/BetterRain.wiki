@@ -116,6 +116,7 @@ Specifies the relative weight of a particular sound when a random selection can 
 |effect|String|The name of the effect to spawn.|
 |chance|Integer|1-in-N chance that the effect will spawn.|
 
+
 |Effect|Comment|
 |---------+----------|
 |steam|Will display steam jet if lava blocks are near by.  Duration is based on the number of lava blocks nearby.|
