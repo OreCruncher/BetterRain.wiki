@@ -1,0 +1,1 @@
+*Applies to 1.7.10-1.0.4.2BETA+ and 1.8.9-2.0.4.2BETA+*
