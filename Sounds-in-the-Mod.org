@@ -1,6 +1,6 @@
-The following sounds are provided with Dynamic Surroundings.  Note that a single sound could be made up of several different ogg files.  When played Minecraft will randomly select one of the ogg files defined for the sound.
+The following sounds are provided with Dynamic Surroundings.  Note that a single sound could be made up of several different ogg files.  When played Minecraft will randomly select one of the ogg files defined for the sound.  When referencing the sound in a configuration make sure you prefix it with =dsurround= so that Minecraft knows where to find it.  (Example: "dsurround:rain" or "dsurround:forest").
 
-|Sound|Type|Comments|
+|Sound Name|Type|Comments|
 |-----+----+--------|
 |rain|weather|The rain patter noise that plays when rain splashes on the ground.|
 |dust|weather|The dust hiss that plays when sandstorms occur in the desert.|
