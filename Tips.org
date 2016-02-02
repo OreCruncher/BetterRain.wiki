@@ -1,0 +1,7 @@
+***** Adjusting Sound
+
+When configuring new sounds for a pack, the Minecraft =/playsound= command can be very useful.  Example:
+
+/playsound dsurround:wolf OreCruncher ~ ~ ~ 0.1
+
+This command plays the =dsurround:wolf= sound at the player =OreCruncher=.  The =~= act as place holders for coordinates, and the =0.1= is the volume at which to play the sound.  You can vary the volume up and down to find out the volume you want to configure in biome config files.
