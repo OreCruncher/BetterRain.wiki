@@ -6,4 +6,4 @@ When using defaults Weather 2 replaces Minecraft's rain/snow rendering routines.
 ****** StellarSky
 Dynamic Surroundings uses the celestial angle of the Minecraft sun to determine day/night.  If StellarSky is being used this means that the length of the day/night cycle can vary over time.
 
-The brightness of an aurora is affected by the amount of light given off by the Moon.  When the moon is full the aurora will not show, and when it is a new moon an aurora will be at it's brightest.  StellarSky alters the behavior of Minecraft's moon as well as it's brightness.  This means that StellarSky behavior will affect aurora rendering. 
+The brightness of an aurora is affected by the amount of light given off by the Moon.  When the moon is full the aurora will not show, and when it is a new moon an aurora will be at it's brightest.  StellarSky alters the behavior of Minecraft's moon as well as it's brightness using some voodoo stellar mechanics.  As a result StellarSky's moon behavior will influence how Dynamic Surroundings auroras render.
