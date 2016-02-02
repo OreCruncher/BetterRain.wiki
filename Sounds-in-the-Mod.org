@@ -33,4 +33,12 @@ When configuring new sounds for a pack, the Minecraft =/playsound= command can b
 /playsound dsurround:wolf OreCruncher ~ ~ ~ 0.1
 #+END_EXAMPLE
 
-This command plays the =dsurround:wolf= sound at the player =OreCruncher=.  The =~= act as place holders for coordinates, and the =0.1= is the volume at which to play the sound.  You can vary the volume up and down to find out the volume you want to configure in biome config files.
+This command plays the =dsurround:wolf= sound at the player =OreCruncher=.  The =~= act as place holders for coordinates, and the =0.1= is the volume at which to play the sound.  You can vary the volume up and down to find out the volume you want to configure in biome config files.  The volume parameter is a floating point value, and it could be very small (0.00000001), or very large (128.0).
+
+***** Minecraft Sound Volume Parameters
+The volume level does two things when the Minecraft sound system plays a sound:
+
++ How loud the sound plays.
++ How far away the sound can be heard.
+
+Generally, the volume is between 0.0 (no sound) and 1.0 (full volume).  Volumes that are 1.0 typically fade out at 16 blocks; volumes less than 1.0 fade out sooner.  A volume level greater than 1.0 still plays at full volume, but have a fade range greater than 16.  The higher the volume, the greater the fade range.
