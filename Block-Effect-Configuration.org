@@ -8,8 +8,10 @@ The table below describes the various parameters that can be defined in the Json
 |---------+----------+-------|
 |blocks|String List|The blocks for which the configuration options apply.|
 |soundReset|Boolean|Clears existing sound configuration for the blocks.|
+|stepSoundRest|Boolean|Clears existing step sound configuration for the blocks.|
 |effectReset|Boolean|Clears existing effects for the blocks.|
 |chance|Integer|1-in-N chance that a spot sound will play.|
+|stepChance|Integer|1-in-N chance that a spot sound will play when players steps on the block.|
 |sounds|List|List of spot sounds configured for the block.  See below.|
 |effects|List|List of effects configured for the block.  See below.|
 
@@ -90,6 +92,7 @@ The sound configuration for blocks is similar to that of biomes.  There are some
 |pitch|float|The pitch to use when playing the sound.|
 |variable|Boolean|The pitch will vary slightly for each play.|
 |weight|Integer|Selection weight of the spot sound if more than one can be selected.|
+|step|Boolean|Indicates the sound is a step sound.|
 
 ****** Sound
 This value determines what sound to play.  It is in a ResourceString format.  As an example, "dsurround:crickets" tells Minecraft to play the sound "crickets" from the mod "dsurround".  This can be any valid sound reference, whether it is from Minecraft, Dynamic Surroundings, or another mod.  For example, if you want to play the Minecart movement sound you could use "minecraft:minecart.base", or want to use the Minecraft flame sound "minecraft:fire.fire".
