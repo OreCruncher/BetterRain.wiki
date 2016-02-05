@@ -206,6 +206,14 @@ This tables describes the tokens that can be present in the condition string.  T
 |night|World|It is nighttime.  Exclusive of day.|
 |raining|World|Currently raining.|
 |<DIMENSION>|World|Name of the player dimension (i.e. Overworld)|
+|<SEASON>|World|Current season (winter, spring, summer, fall) if CalendarAPI installed, otherwise "noseason".|
+|fog|World|Current fog level at the player location is >= 0.01|
+|dry|World|Current player biome is dry (no rain).|
+|humid|World|Current player biome is humid.|
+|tcocean|World|Temp category of the player biome is ocean.|
+|tccold|World|Temp category of the player biome is cold.|
+|tcmedium|World|Temp category of the player biome is medium.|
+|tcwarm|World|Temp category of the player biome is warm|
 |hurt|Player|40% or less health remaining.|
 |hungry|Player|40% or less food bar remaining.|
 |burning|Player|On fire.|
@@ -222,9 +230,6 @@ This tables describes the tokens that can be present in the condition string.  T
 |ridingpig|Player|Riding a pig.|
 |riding|Player|Riding something that isn't known.|
 |freezing|Player|Temp at the player location is freezing.|
-|fog|Player|Current fog level at the player location is >= 0.01|
-|<SEASON>|World|Current season (winter, spring, summer, fall) if CalendarAPI installed, otherwise "noseason".|
-
 
 ****** Volume
 Normally a sound will be played at a volume of 1.0F as a default.  Sometimes the supplied sound is too loud so specifying a lower volume would be appropriate.  You will have to experiment to find the right value for the sound you are playing.
