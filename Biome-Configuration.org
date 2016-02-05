@@ -205,6 +205,7 @@ This tables describes the tokens that can be present in the condition string.  T
 |day|World|It is daytime.  Exclusive of night.|
 |night|World|It is nighttime.  Exclusive of day.|
 |raining|World|Currently raining.|
+|<DIMENSION>|World|Name of the player dimension (i.e. Overworld)|
 |hurt|Player|40% or less health remaining.|
 |hungry|Player|40% or less food bar remaining.|
 |burning|Player|On fire.|
@@ -220,6 +221,8 @@ This tables describes the tokens that can be present in the condition string.  T
 |ridingboat|Player|Riding a boat.|
 |ridingpig|Player|Riding a pig.|
 |riding|Player|Riding something that isn't known.|
+|freezing|Player|Temp at the player location is freezing.|
+|fog|Player|Current fog level at the player location is >= 0.01|
 
 
 ****** Volume
