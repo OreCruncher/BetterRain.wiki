@@ -223,6 +223,7 @@ This tables describes the tokens that can be present in the condition string.  T
 |riding|Player|Riding something that isn't known.|
 |freezing|Player|Temp at the player location is freezing.|
 |fog|Player|Current fog level at the player location is >= 0.01|
+|<SEASON>|World|Current season (winter, spring, summer, fall) if CalendarAPI installed, otherwise "noseason".|
 
 
 ****** Volume
