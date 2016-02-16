@@ -60,3 +60,6 @@ Aurora w/Calm Snow
 
 Firejets in the Nether
 [[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/firejets.png]]
+
+Steam rising from Water
+[[https://raw.githubusercontent.com/OreCruncher/BetterRain/master/docs/images/steam.png]]
