@@ -1,7 +1,17 @@
 *** Welcome to Dynamic Surroundings!
-This mod is based on the [[http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2134067-better-rain-v0-15-bug-fixes][Better Rain mod by Wirsbo]].  Since he hasn't been active I developed a mod based on what he has done.
 
-*Features*
+Dynamic Surroundings enhances Minecraft game play by introducing biome and block based sound effects as well as particle animations.
+
+*** Credits
++ [[http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2134067-better-rain-v0-15-bug-fixes][Better Rain mod by Wirsbo]]
++ [[http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1287376-1-4-7-aurora-rubealis-v1-0-1-auroras-in-minecraft][Aurora Rubealis by MrRube]]
++ [[http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1290546-presence-footsteps-an-overly-complicated-sound][Presence Footsteps by Hurricaaane]]
+
+*** Features
+
+****** Storms
+
++ Modifies the texture and sound of rainfall based on storm intensity.
 
 + When it starts to rain in Minecraft, Dynamic Surroundings generates a storm intensity value. This intensity governs things like texture selection, particle effects, sound, sky darkness, and volume while it is raining.
 + Storm intensity affects rainfall, snowfall, and dust storms in the desert.
