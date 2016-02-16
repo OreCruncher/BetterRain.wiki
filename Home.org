@@ -27,6 +27,7 @@ Blocks can have a variety of effects, sound as well as visual.  Examples:
 + Soul Sand can trigger demonic laughter.
 + Wooden planks can squeak when walked upon.
 + Dust motes can fall from various blocks.
++ Steam will rise from water because of nearby lava.
 ****** Footstep Acoustics
 Presence Footsteps is integrated directly within Dynamic Surroundings.  This feature generates different footstep sounds as the player walks and jumps.  The sounds played are based upon the material that the player is standing on or moving through.
 ****** Player Effects
