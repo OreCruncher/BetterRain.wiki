@@ -83,7 +83,7 @@ general {
 
 logging {
     # Enables/disables debug logging of the mod [default: false]
-    B:"Enable Debug Logging"=true
+    B:"Enable Debug Logging"=false
 
     # Enables/disables online version checking [default: true]
     B:"Enable Online Version Check"=true
