@@ -95,7 +95,7 @@ player {
     B:"Damage Popoffs"=true
 
     # Suppress player's potion particles from rendering [default: false]
-    B:"Suppress Potion Particles"=true
+    B:"Suppress Potion Particles"=false
 
     "potion hud" {
         # Size scale of icons (lower is smaller) [range: 0.0 ~ 1.0, default: 0.5]
