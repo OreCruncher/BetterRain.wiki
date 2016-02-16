@@ -29,6 +29,15 @@ Blocks can have a variety of effects, sound as well as visual.  Examples:
 + Dust motes can fall from various blocks.
 ****** Footstep Acoustics
 Presence Footsteps is integrated directly within Dynamic Surroundings.  This feature generates different footstep sounds as the player walks and jumps.  The sounds played are based upon the material that the player is standing on or moving through.
+****** Player Effects
+Various effects, both sound and visual, can be triggered or suppressed:
++ Damage/Heal pop offs.  Whenever a mob gets hurt or is healed a pop-off particle will fly off around the mob indicating the amount of change.
++ Weapon swoosh. A sound gets played when striking a mob with a sword or axe.
++ Jump.  A "huh" sound will play when jumping.
++ Bow pull.  A sound gets played when a player pulls back on a bow.
++ Crafting sound.  Plays when an item is crafted by the player.
++ Heartbeat.  When a players health drops to 40% or less Steve's heart begins to beat loudly.
++ Hunger.  When a players food bar drops to 40% or less the stomach beings to rumble.
 
 *** Screen Captures
 
