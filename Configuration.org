@@ -23,11 +23,20 @@ aurora {
     I:"Spawn Offset"=150
 }
 
+
 biomes {
     # Configuration files for configuring Biome Registry [default: ]
     S:"Config Files" <
      >
 }
+
+
+block {
+    # Configuration files for configuring Block sounds and behavior [default: ]
+    S:"Config Files" <
+     >
+}
+
 
 dimensions {
     # Configuration files for configuring Dimension Registry [default: ]
@@ -35,9 +44,13 @@ dimensions {
      >
 }
 
+
 fog {
     # Enable biome specific fog density and color [default: true]
     B:"Biome Fog"=true
+
+    # Visibility factor to apply to biome fog (higher is thicker) [range: 0.0 ~ 5.0, default: 1.0]
+    S:"Biome Fog Factor"=1.0
 
     # Allow desert fog when raining [default: true]
     B:"Desert Fog"=true
@@ -52,6 +65,7 @@ fog {
     S:"Elevation Haze Factor"=1.0
 }
 
+
 general {
     # Default maximum rain strength for a dimension [range: 0.0 ~ 1.0, default: 1.0]
     S:"Default Maximum Rain Strength"=1.0
@@ -59,29 +73,17 @@ general {
     # Default minimum rain strength for a dimension [range: 0.0 ~ 1.0, default: 0.0]
     S:"Default Minimum Rain Strength"=0.0
 
+    # Adjust cloud graphics based on configured cloud height [default: true]
+    B:"Fancy Cloud Handling"=true
+
     # Block radius/range around player for special effect application [range: 8 ~ 32, default: 16]
     I:"Special Effect Range"=16
 }
 
 
-jets {
-    # 1-in-N chance per random tick a bubblejet will spawn in water [range: 300 ~ 2147483647, default: 1800]
-    I:"Bubblejet Spawn Chance"=1800
-
-    # Enable bubblejet spawn in water [default: true]
-    B:"Bubblejets Enabled"=true
-
-    # 1-in-N chance per random tick a firejet will spawn on lava blocks [range: 300 ~ 2147483647, default: 1800]
-    I:"Firejet Spawn Chance"=1800
-
-    # Enable firejet spawn on lava blocks [default: true]
-    B:"Firejets Enabled"=true
-}
-
-
 logging {
     # Enables/disables debug logging of the mod [default: false]
-    B:"Enable Debug Logging"=false
+    B:"Enable Debug Logging"=true
 
     # Enables/disables online version checking [default: true]
     B:"Enable Online Version Check"=true
@@ -89,8 +91,29 @@ logging {
 
 
 player {
+    # Controls display of damage popoffs when an entity is damaged [default: true]
+    B:"Damage Popoffs"=true
+
     # Suppress player's potion particles from rendering [default: false]
     B:"Suppress Potion Particles"=true
+
+    "potion hud" {
+        # Size scale of icons (lower is smaller) [range: 0.0 ~ 1.0, default: 0.5]
+        S:"Display Scale"=0.5
+
+        # Enable display of potion icons in display [default: true]
+        B:Enable=true
+
+        # Offset from left side of screen [range: 0 ~ 2147483647, default: 5]
+        I:"Left Offset"=5
+
+        # Offset from top of screen [range: 0 ~ 2147483647, default: 5]
+        I:"Top Offset"=38
+
+        # Transparency factor for icons (higher more solid) [range: 0.0 ~ 1.0, default: 0.5]
+        S:Transparency=0.5
+    }
+
 }
 
 
@@ -108,53 +131,56 @@ rain {
     S:"Sound Level"=1.0
 }
 
+
 sound {
+    # Automatically configure sound channels [default: true]
+    B:"Autoconfigure Channels"=true
+
+    # Sounds to block from playing [default: ]
+    S:"Blocked Sounds" <
+     >
+
+    # Enable sound when bow is pulled [default: true]
+    B:"Bow Pull Sound"=true
+
+    # Enable sound when item crafted [default: true]
+    B:"Crafting Sound"=true
+
+    # Sounds to cull from frequent playing [default: [^minecraft:liquid.*], [minecraft:mob.sheep.say], [minecraft:mob.chicken.say], [minecraft:mob.cow.say], [minecraft:mob.pig.say]]
+    S:"Culled Sounds" <
+        ^minecraft:liquid.*
+        minecraft:mob.sheep.say
+        minecraft:mob.chicken.say
+        minecraft:mob.cow.say
+        minecraft:mob.pig.say
+     >
+
     # Enable biome sounds [default: true]
     B:"Enable Biome Sounds"=true
 
-    "ice cracking" {
-        # 1-in-N chance for sound spawn [range: 1 ~ 2147483647, default: 10000]
-        I:Chance=10000
+    # Enable footstep sounds [default: true]
+    B:Footsteps=true
 
-        # Enable client side sound effect [default: true]
-        B:Enabled=true
+    # Sound scale factor for footstep sounds [range: 0.0 ~ 1.0, default: 0.3]
+    S:"Footsteps Sound Factor"=0.3
 
-        # Factor to apply to sound volume [range: 0.0 ~ 5.0, default: 1.0]
-        S:"Scaling Factor"=1.0
-    }
+    # Enable sound effect when jumping [default: true]
+    B:"Jump Sound"=true
 
-    "frog croaks" {
-        # 1-in-N chance for sound spawn [range: 1 ~ 2147483647, default: 25]
-        I:Chance=25
+    # Master sound scale factor for biome and block sounds [range: 0.0 ~ 1.0, default: 0.5]
+    S:"Master Sound Scale Factor"=0.5
 
-        # Enable client side sound effect [default: true]
-        B:Enabled=true
+    # Number of normal sound channels to configure in the sound system (manual) [range: 28 ~ 2147483647, default: 28]
+    I:"Number Normal Channels"=28
 
-        # Factor to apply to sound volume [range: 0.0 ~ 5.0, default: 1.0]
-        S:"Scaling Factor"=1.0
-    }
+    # Number of streaming sound channels to configure in the sound system (manual) [range: 4 ~ 2147483647, default: 4]
+    I:"Number Streaming Channels"=4
 
-    "redstone ore" {
-        # 1-in-N chance for sound spawn [range: 1 ~ 2147483647, default: 100]
-        I:Chance=100
+    # Ticks between water and lava sound events (0 to disable culling) [range: 0 ~ 2147483647, default: 20]
+    I:"Sound Culling Threshold"=20
 
-        # Enable client side sound effect [default: true]
-        B:Enabled=true
-
-        # Factor to apply to sound volume [range: 0.0 ~ 5.0, default: 1.0]
-        S:"Scaling Factor"=1.0
-    }
-
-    "soul sand" {
-        # 1-in-N chance for sound spawn [range: 1 ~ 2147483647, default: 8000]
-        I:Chance=8000
-
-        # Enable client side sound effect [default: true]
-        B:Enabled=true
-
-        # Factor to apply to sound volume [range: 0.0 ~ 5.0, default: 1.0]
-        S:"Scaling Factor"=1.0
-    }
+    # Enable weapons swing sound effect when attacking [default: true]
+    B:"Swing Sound"=true
 }
 #+END_EXAMPLE
 
