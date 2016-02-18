@@ -13,7 +13,7 @@ The table below describes the various parameters that can be defined:
 |weather|Boolean|Whether to allow weather effects in the dimension.|
 
 -----
-**.0.5.1BETA+*
+*1.7.10-1.0.5.1BETA+ and 1.8.9-2.0.5.1BETA+*
 |Parameter|Value Type|Comment|
 |---------+----------+-------|
 |name|String|Name of the dimension.  If used dimId does not have to be specified.  Match is based on dimension name.|
