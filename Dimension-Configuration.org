@@ -12,6 +12,13 @@ The table below describes the various parameters that can be defined:
 |aurora|Boolean|Whether to allow auroras in the dimension.|
 |weather|Boolean|Whether to allow weather effects in the dimension.|
 
+-----
+*.0.5.1BETA+
+|Parameter|Value Type|Comment|
+|---------+----------+-------|
+|name|String|Name of the dimension.  If used dimId does not have to be specified.  Match is based on dimension name.|
+-----
+
 In order to define dimension options the first thing that needs to be done is to create a Json file in the =./minecraft/config/dsurround/= configuration directory.  It is a normal text file but has a specific Json syntax that must be followed.  Here is an example of such a file:
 
 #+BEGIN_EXAMPLE
