@@ -37,6 +37,7 @@ The following sounds are provided with Dynamic Surroundings.  Note that a single
 |rattlesnake|ambient|Spot sound for rattle snakes in desert.|
 |elephant|ambient|Spot sound for elephant trumpets in Savanna.|
 |hiss|ambient|Cat like hiss spot sound for grass and monster egg blocks.|
+|breathing|ambient|Block sound for netherbrick while in the Nether.|
 |newsprint|ambient|Spot sound for bookshelf blocks.|
 |pageflip|ambient|Spot sound for bookshelf block.|
 |pageflipheavy|ambient|Spot sound for bookshelf block.|
