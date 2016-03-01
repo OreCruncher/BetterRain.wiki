@@ -264,6 +264,12 @@ Indicates the type of sound this entry represents.  The following are the possib
 |spot|Sound is a spot sound and will play based on appropriate conditions and randmoness.|
 |step|Sound is a sound that can play while a player is walking on a block.  Only applies to block sounds.|
 
+****** RepeatDelay
+The number of ticks to delay between sound plays.  Sometimes there needs to be spacing when playing a sound, such as the stomach rumble when a player is hungry.
+
+****** RepeatDelayRandom (*.0.5.4BETA+)
+An additional random number of ticks that will be added to repeatDelay when calculating the number of ticks to delay for the next play interval.  For example, if repeatDelay is 300, and repeatDelayRandom is 1000, the effective delay amount will be 300-1299 ticks.
+
 ****** Weight
 Specifies the relative weight of a particular sound when a random selection can be made.  The higher the weight the higher the likelyhood of selection.  Selection behavior of a sound is similar to the weighted selections from Minecraft's chest content tables.  If a weight is not specified a value of 10 is assumed.
 
